@@ -107,3 +107,7 @@ What do you notice? What possible ways could you solve the issue.
 Note: For authentication, the backend expects a `access_token` as a cookie, a `Bearer` token or a `access_token` as a query parameter. The actual value of the token does not matter.
 
 ### Happy coding!
+
+Final Output
+<img width="1508" height="705" alt="Screenshot 2026-01-15 at 6 08 34 PM" src="https://github.com/user-attachments/assets/3bcbd9ef-68e6-46ad-8a33-4eddbbb4aa96" />
+
